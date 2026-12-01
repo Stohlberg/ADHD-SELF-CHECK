@@ -1,0 +1,16 @@
+# Build outputs
+build/
+app/build/
+.gradle/
+.kotlin/
+
+# Machine-local / IDE
+.idea/
+*.iml
+local.properties
+.hallmark/
+
+# Signing keys and binaries (the APK is published under Releases instead)
+*.keystore
+*.jks
+*.apk
